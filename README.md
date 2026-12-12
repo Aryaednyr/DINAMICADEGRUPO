@@ -16,3 +16,9 @@ Aulas de GitHub
 1. Descasca e corta os legumes.
 2. Coloca-os numa panela com a água, um fio de azeite e sal.
 3. Coze até os legumes ficarem macios e tritura a sopa.
+    nomes:
+            Susana
+            Tiago
+            Ady
+            Rui
+            Samuel
