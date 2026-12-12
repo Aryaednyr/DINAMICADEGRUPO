@@ -20,7 +20,7 @@ Aulas de GitHub
     nomes:
             Susana
             Tiago
-            Ady
+            Aryaednyr
             Rui
             Samuel
 
