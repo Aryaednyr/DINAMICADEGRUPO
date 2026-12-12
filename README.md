@@ -1,6 +1,7 @@
 # DINAMICADEGRUPO
 APRENDER A FAZER TRABALHO EM CONJUNTO
 Aulas de GitHub
+Está a terminar
 
 
 ## Sopa de legumes
